@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spin &amp; Stick: Dojo — Stiahnuť hru</title>
+  <meta name="description" content="Stiahni si Spin &amp; Stick: Dojo jedným klikom na iPhone alebo Android!">
+  <meta property="og:title" content="Spin &amp; Stick: Dojo">
+  <meta property="og:description" content="Prekonáš môj level v Spin &amp; Stick: Dojo? Stiahni jedným klikom!">
+  <meta property="og:type" content="website">
+  <script>
+    (function () {
+      var IOS_URL = "https://apps.apple.com/app/id6849741399";
+      var ANDROID_URL = "https://play.google.com/store/apps/details?id=com.donynko.spinstick";
+      var ua = navigator.userAgent || navigator.vendor || window.opera || "";
+      var isIOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+      var isAndroid = /Android/i.test(ua);
+      if (isIOS) {
+        window.location.replace(IOS_URL);
+      } else if (isAndroid) {
+        window.location.replace(ANDROID_URL);
+      }
+    })();
+  </script>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(180deg, #F6EFE0 0%, #EBDDC3 100%);
+      color: #161412;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      padding: 24px;
+    }
+    .card {
+      max-width: 440px;
+      width: 100%;
+      background: #FAF3E3;
+      border: 4px solid #161412;
+      border-radius: 26px;
+      padding: 36px 28px;
+      text-align: center;
+      box-shadow: 0 10px 0 rgba(22, 20, 18, 0.14);
+    }
+    h1 { font-size: 2.1rem; letter-spacing: 1px; margin-bottom: 4px; }
+    .dojo {
+      display: inline-block;
+      background: #A8241C;
+      color: #FAF3E3;
+      font-weight: 800;
+      letter-spacing: 3px;
+      padding: 4px 18px;
+      border-radius: 999px;
+      border: 3px solid #161412;
+      margin-bottom: 18px;
+    }
+    p { color: #554C42; font-size: 1.05rem; margin-bottom: 26px; line-height: 1.45; }
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 16px 20px;
+      margin-bottom: 14px;
+      border-radius: 999px;
+      border: 4px solid #161412;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 1.1rem;
+      transition: transform 0.1s ease;
+    }
+    .btn:active { transform: scale(0.97); }
+    .btn-ios { background: #161412; color: #FAF3E3; }
+    .btn-android { background: #A8241C; color: #FAF3E3; }
+    .sub { font-size: 0.85rem; color: #6E655B; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>SPIN &amp; STICK</h1>
+    <div class="dojo">DOJO</div>
+    <p>Prekonáš môj level? Stiahni si hru zadarmo pre iPhone alebo Android jedným klikom!</p>
+    <a class="btn btn-ios" href="https://apps.apple.com/app/id6849741399">Stiahnuť v App Store (iOS)</a>
+    <a class="btn btn-android" href="https://play.google.com/store/apps/details?id=com.donynko.spinstick">Stiahnuť v Google Play (Android)</a>
+    <div class="sub">Na mobile ťa stránka presmeruje automaticky.</div>
+  </main>
+</body>
+</html>
